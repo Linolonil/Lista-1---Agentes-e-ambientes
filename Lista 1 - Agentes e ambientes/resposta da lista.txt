@@ -1,0 +1,74 @@
+1.  b
+2.  c
+3.  c
+4.  a
+5.  b
+6.  c
+7.  a
+8.  c
+9.  b
+10. b
+
+11. Definição de Agente Racional: Um agente racional é aquele que, para cada sequência de percepções possível, seleciona uma ação que se espera que maximize sua medida de desempenho, dada a evidência fornecida pela sequência de percepções e qualquer conhecimento interno que o agente possua.
+
+12. Exemplos de Aplicação de IA na Saúde:
+    - Diagnóstico por imagem: Análise de radiografias, tomografias e ressonâncias para identificar patologias.
+    - Descoberta de medicamentos: Aceleração do processo de pesquisa e desenvolvimento de novos fármacos.
+
+13. Ambientes Totalmente vs. Parcialmente Observáveis:
+    - Totalmente observável: O agente tem acesso a todas as informações relevantes do estado do ambiente a todo momento.
+    - Parcialmente observável: O agente possui apenas informações limitadas sobre o estado do ambiente, necessitando inferir ou lembrar de informações.
+
+14. Impacto Socioeconômico da IA (Positivo e Negativo):
+    - Impacto Positivo: Aumento da produtividade em diversos setores, automação de tarefas repetitivas e otimização de processos.
+    - Impacto Negativo: Desemprego tecnológico devido à substituição de mão de obra humana e aprofundamento de desigualdades sociais.
+
+15. Contribuição do Big Data para a IA: O Big Data permitiu o desenvolvimento e a eficácia de modelos de aprendizado de máquina, especialmente redes neurais profundas (Deep Learning). Ele forneceu o volume massivo de dados necessário para que esses modelos pudessem aprender padrões complexos diretamente dos dados, impulsionando avanços significativos em áreas como visão computacional e processamento de linguagem natural.
+
+16. b
+17. c
+18. d
+19. b
+20. c
+21. c
+22. a
+23. a
+24. a
+25. b
+
+26. Diferença entre Agentes Baseados em Objetivos e em Utilidade:
+    - Agentes baseados em objetivos: Operam para alcançar metas específicas, tratando os resultados de forma binária (meta alcançada ou não).
+    - Agentes baseados em utilidade: Avaliam diferentes estados do mundo com base em um grau de "felicidade" ou sucesso (utilidade), permitindo decisões mais refinadas quando há múltiplos objetivos conflitantes ou incerteza.
+
+27. Exemplo de Agente que Aprende: Um assistente virtual (como Alexa ou Google Assistant) que melhora suas respostas e recomendações com base nas interações passadas com o usuário, adaptando-se às suas preferências e padrões de uso.
+
+28. Limitação dos Agentes Reativos Simples: Eles são limitados porque não possuem memória de percepções passadas (são "sem estado"). Suas decisões são baseadas unicamente na percepção atual, o que os impede de agir de forma ótima em ambientes onde o histórico é relevante.
+
+29. Ambientes Determinísticos vs. Estocásticos:
+    - Determinístico: O próximo estado do ambiente é completamente determinado pelo estado atual e pela ação executada pelo agente. O resultado de uma ação é certo.
+    - Estocástico: O resultado de uma ação não é totalmente certo e é descrito por uma distribuição de probabilidade. Há um elemento de aleatoriedade.
+
+30. Exemplos de Ambientes Contínuos e Discretos:
+    - Ambiente Contínuo: Controle de tráfego aéreo, onde variáveis como posição, velocidade e tempo mudam de forma fluida.
+    - Ambiente Discreto: Um jogo de xadrez, onde os estados (posições das peças) e as ações (movimentos) são finitos e distintos.
+
+31. b
+
+32. Tipos de Agentes e Desafios:
+    a) Níveis de Complexidade: Um agente básico seria o reativo simples, que age com base em regras de condição-ação. Um agente avançado seria um agente que aprende, capaz de adaptar e melhorar seu desempenho ao longo do tempo.
+    b) Diferença Fundamental: A principal diferença é a capacidade de aprendizado e adaptação. O agente avançado modifica seu comportamento com base na experiência, enquanto o básico possui um comportamento fixo.
+    c) Desafios da IA Avançada: Os principais desafios incluem o viés algorítmico (reprodução de preconceitos presentes nos dados), a privacidade dos dados, o alto custo computacional para treinamento e a explicabilidade dos modelos (caixa-preta).
+
+33. Modelos de Ambiente e Percepção:
+    a) Tipos de Agentes: O primeiro agente, com objetivos fixos, é um agente baseado em objetivos. O segundo, que considera a qualidade do resultado, é um agente baseado em utilidade.
+    b) Papel do Modelo de Ambiente: O modelo do ambiente (conhecimento sobre "como o mundo funciona") é crucial para que o agente possa prever as consequências de suas ações e tomar decisões informadas, especialmente em ambientes parcialmente observáveis.
+    c) Superando a Percepção Limitada: Para lidar com a percepção limitada, o agente poderia usar memória interna para rastrear o estado do mundo ou utilizar sensores adicionais para obter mais informações sobre o ambiente.
+
+34. Análise de um Carro Autônomo como Agente:
+    a) Classificação do Ambiente: O ambiente de um carro autônomo é parcialmente observável (não se pode ver tudo ao redor), dinâmico (muda enquanto o agente delibera) e estocástico (as ações de outros motoristas e pedestres são incertas).
+    b) Estratégias de Decisão: O agente lida com essas características usando modelos probabilísticos para prever o comportamento de outros elementos, aprendizado por reforço para otimizar a política de direção e múltiplos sensores (câmeras, LiDAR, radar) para construir um modelo mais completo do ambiente.
+    c) Principais Desafios: Os desafios incluem a incerteza nas interações com motoristas humanos e pedestres, a necessidade de tomar decisões em tempo real em um ambiente altamente dinâmico e a garantia de segurança em situações imprevistas (os "edge cases").
+
+35. d
+
+============================================================
